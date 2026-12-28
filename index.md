@@ -149,26 +149,6 @@ title: North American GeoGebra Journal
   line-height: 1.4;
 }
 
-.migration-banner {
-  background: var(--amber-light);
-  border: 1px solid #fcd34d;
-  border-radius: 6px;
-  padding: 0.7rem 1rem;
-  font-size: 0.8rem;
-  color: #78350f;
-  margin-bottom: 1.25rem;
-  display: flex;
-  gap: 0.5rem;
-  align-items: flex-start;
-  line-height: 1.5;
-}
-
-.migration-banner a {
-  color: #92400e;
-  font-weight: 600;
-  text-decoration: underline;
-}
-
 /* ── HOME-SPECIFIC: news / call-for-participation panel ── */
 .news-panel {
   border: 1px solid var(--gray-100);
@@ -274,21 +254,6 @@ title: North American GeoGebra Journal
   }
 }
 </style>
-
-
-<div class="migration-banner">
-  <span>⚠</span>
-  <span>
-    <strong>Platform migration in progress.</strong>
-    All back volumes remain available at the
-    <a href="https://mathed.miamioh.edu/index.php/ggbj" target="_blank">
-      legacy OJS site
-    </a>.
-    Questions?
-    <a href="contact.html">Contact the editor</a>
-  </span>
-</div>
-
 
 <div class="news-panel">
 
