@@ -11,7 +11,7 @@ peer-reviewed, open-access journal on GeoGebra and other interactive
 mathematics software in education, K–16. Published continuously since 2012.
 ISSN 2162-3856.
 
-**Live site:** https://northamericangeogebrajournal.github.io/website/
+**Live site:** https://geogebrajournal.com/
 **Legacy OJS archive (2012–2026):** https://mathed.miamioh.edu/index.php/ggbj
 
 > The journal moved from Miami University to the University of Southern Maine in
@@ -29,7 +29,7 @@ This repo is one part of a GitHub-native, JOSS-like publishing system:
 | [**article-template**](https://github.com/NorthAmericanGeoGebraJournal/article-template) | What authors "Use this template" from — `paper.md`, `paper.bib`, and a build workflow that produces a journal-styled PDF. |
 
 **Authors start at `article-template`, not here.** See
-[submit](https://northamericangeogebrajournal.github.io/website/submit.html)
+[submit](https://geogebrajournal.com/submit.html)
 for the full process.
 
 ## How the site is built

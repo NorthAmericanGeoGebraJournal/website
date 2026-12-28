@@ -35,7 +35,7 @@
   --content-max: 1240px;
 }
 
-html { scroll-behavior: smooth; font-size: 17px; }
+html { scroll-behavior: smooth; font-size: 18px; }
 
 body {
   font-family: 'DM Sans', system-ui, sans-serif;
