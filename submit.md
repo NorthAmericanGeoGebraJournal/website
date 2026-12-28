@@ -64,7 +64,8 @@ in the open. Before you begin, please know what that means:
 <p>
 Create your manuscript from the article template. Click <strong>Use this
 template</strong> to get your own repository with <code>paper.md</code>,
-a bibliography, a figures folder, and a workflow that builds your PDF.
+a bibliography, a figures folder, and a workflow that builds your PDF. Make the
+repository <strong>public</strong>; the journal's tools cannot read a private one.
 </p>
 <a class="btn primary" href="https://github.com/NorthAmericanGeoGebraJournal/article-template" target="_blank" rel="noopener">
 Get the article template &nearr;
@@ -75,9 +76,10 @@ Get the article template &nearr;
 <div class="card-title">Step 2 &middot; Write your paper</div>
 <p>
 Write in <code>paper.md</code> using Markdown for text and LaTeX for
-mathematics. Push to your repository and the build workflow produces a PDF in
-the journal's style, so you can see exactly how your article will look before
-you submit. See the <a href="#preparation">preparation guidelines</a> below.
+mathematics. Edit it on GitHub, or upload it with <strong>Add file &rarr; Upload
+files</strong>. Every change starts a build: open the <strong>Actions</strong>
+tab, click the latest run, and download <strong>paper</strong> to see your
+article in the journal's style. See the <a href="#preparation">preparation guidelines</a> below.
 </p>
 </div>
 
@@ -85,7 +87,7 @@ you submit. See the <a href="#preparation">preparation guidelines</a> below.
 <div class="card-title">Step 3 &middot; Open a submission issue</div>
 <p>
 When your manuscript is ready, open a submission issue in the editorial
-repository. The form walks you through the author checklist and records your
+repository and paste your repository's URL into the form. The form walks you through the author checklist and records your
 consent to open review. An editor checks scope and conflicts, then assigns
 reviewers.
 </p>
