@@ -76,5 +76,5 @@ review record for each article. Reviewers who have served will be listed here.
 
 <p class="muted" style="margin-top:1rem;font-size:0.9rem">
 Interested in reviewing for the journal?
-<a href="{{ '/contact.html' | relative_url }}">Contact the editor</a>.
+<a href="https://github.com/NorthAmericanGeoGebraJournal/editorial/issues/new?template=volunteer-reviewer.yml" target="_blank" rel="noopener">Volunteer to review</a>.
 </p>

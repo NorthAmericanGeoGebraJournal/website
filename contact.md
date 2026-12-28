@@ -27,10 +27,9 @@ please contact the editors.
 </p>
 
 <p>
-Email:
-<a href="mailto:geogebrajournal@gmail.com">
-geogebrajournal@gmail.com
-</a>
+Ask in the
+<a href="https://github.com/NorthAmericanGeoGebraJournal/editorial/discussions" target="_blank" rel="noopener">editorial discussions</a>
+on GitHub. The editors read every thread.
 </p>
 
 </div>
@@ -41,8 +40,10 @@ geogebrajournal@gmail.com
 <h2>Reviewer Community</h2>
 
 <p>
-Researchers and mathematics educators interested in serving as reviewers
-are encouraged to contact the editorial team.
+Researchers and mathematics educators interested in serving as reviewers can
+<a href="https://github.com/NorthAmericanGeoGebraJournal/editorial/issues/new?template=volunteer-reviewer.yml" target="_blank" rel="noopener">volunteer here</a>.
+The form takes a few minutes and needs a free GitHub account, since reviews
+take place on GitHub.
 </p>
 
 </div>

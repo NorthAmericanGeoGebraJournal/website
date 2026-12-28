@@ -108,4 +108,4 @@ front matter. The legacy corpus is almost entirely **CC BY-NC-SA 4.0**.
 
 ## Contact
 
-geogebrajournal@gmail.com
+Ask the editors in [editorial discussions](https://github.com/NorthAmericanGeoGebraJournal/editorial/discussions).
