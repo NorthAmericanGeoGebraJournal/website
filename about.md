@@ -65,9 +65,9 @@ and no review records exist for them.
 
 We are actively recruiting **reviewers** and **editorial board members** across
 dynamic geometry, linear algebra, statistics education, teacher preparation, and
-computational tools for mathematics teaching. If you would like to take part,
-[contact the editor](contact.html) with your areas of interest and the software
-you work with.
+computational tools for mathematics teaching. To review,
+[volunteer here]({{ site.journal.reviewer_signup }}){:target="_blank" rel="noopener"}. To join the board,
+[contact the editor](contact.html).
 
 The journal continues the tradition of the original GeoGebra journal
 collection and is transitioning to a modern GitHub-based publishing

@@ -321,10 +321,10 @@ undergraduate instruction.
   </span>
 </a>
 
-<a href="contact.html" class="call-card">
+<a href="{{ site.journal.reviewer_signup }}" class="call-card" target="_blank" rel="noopener">
   <span class="call-title">Call for Reviewers &rarr;</span>
   <span class="call-desc">
-    Tell us your areas and the software you know. Reviewers are publicly
+    Sign up in a few minutes with your topics and grade levels. Reviewers are publicly
     credited for every review they complete.
   </span>
 </a>

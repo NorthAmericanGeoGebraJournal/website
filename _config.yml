@@ -21,6 +21,7 @@ plugins:
 journal:
   abbr: "NAGJ"
   issn: "2162-3856"
+  reviewer_signup: "https://github.com/NorthAmericanGeoGebraJournal/editorial/issues/new?template=volunteer-reviewer.yml"
   tagline: "Fostering mathematical understanding through visualization and exploration."
   founded: 2012
   acceptance_rate: "53%"

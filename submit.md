@@ -173,6 +173,8 @@ published article.
 &nbsp;&middot;&nbsp;
 <a href="https://github.com/NorthAmericanGeoGebraJournal/editorial/blob/main/checklists/reviewer.md" target="_blank" rel="noopener">Reviewer checklist</a>
 &nbsp;&middot;&nbsp;
+<a href="{{ site.journal.reviewer_signup }}" target="_blank" rel="noopener">Volunteer to review</a>
+&nbsp;&middot;&nbsp;
 <a href="https://github.com/NorthAmericanGeoGebraJournal/editorial/blob/main/policies/review-process.md" target="_blank" rel="noopener">Review process</a>
 
 From 1 September 2026, submitted manuscripts are reviewed openly by members of

@@ -41,7 +41,7 @@ on GitHub. The editors read every thread.
 
 <p>
 Researchers and mathematics educators interested in serving as reviewers can
-<a href="https://github.com/NorthAmericanGeoGebraJournal/editorial/issues/new?template=volunteer-reviewer.yml" target="_blank" rel="noopener">volunteer here</a>.
+<a href="{{ site.journal.reviewer_signup }}" target="_blank" rel="noopener">volunteer here</a>.
 The form takes a few minutes and needs a free GitHub account, since reviews
 take place on GitHub.
 </p>
