@@ -15,7 +15,7 @@ volume: 14
 issue: 1
 year: 2026
 date: "2026-12-27"
-pages: "48--55"
+pages: "48--56"
 page_start: 48
 
 article_type: "Technical Note"
