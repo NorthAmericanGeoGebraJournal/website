@@ -116,6 +116,55 @@ describe? Satisfy it with a linked GeoGebra resource, the construction commands,
 or figures with a described procedure. Any one is enough; an applet is not
 required.
 
+<h2 id="ai-policy">Use of AI tools</h2>
+
+Every submission must reflect human intention, expertise, and accountability.
+AI tools have well-documented limits, and the authors, not the reviewers, answer
+for what a manuscript says. This policy is adapted from the policy on AI use of
+the Society for Industrial and Applied Mathematics (SIAM).
+
+Authors must be human and able to defend every part of the submission. Each
+co-author is accountable for the submission, its revisions, and the accepted
+version. If a contributor is responsible for only one narrow part of the work,
+say so in the manuscript's Acknowledgements and in the submission issue.
+
+Every manuscript must include a section headed **Disclosure on AI use**, placed
+before the references. It states which AI tools were used and for what, or that
+none were used, and ends with the sentence "The authors assume responsibility
+for all content." Grammar and spelling checkers need not be disclosed.
+
+Any AI use in the following work must be disclosed and checked with particular
+care.
+
+- **Literature review and related work.** AI summaries can distort or invent
+  what a paper claims. Make sure every description of prior work is accurate
+  and that the review is complete.
+- **Theorems, proofs, and derivations.** AI tools produce proofs that look
+  plausible, are wrong, and are hard to check. The authors are responsible for
+  the correctness of all mathematics.
+- **GeoGebra constructions, scripts, and code.** AI-written commands or code can
+  implement the wrong method or fail on cases nobody tested. Test them yourself,
+  and make them available, as an applet, construction commands, or a public
+  repository, so a reader can reproduce the work.
+- **Data.** If AI tools generated or processed data, including classroom data,
+  describe the method in enough detail to judge its validity and repeat it.
+  Share the code and data where your ethics approval permits.
+- **Figures.** Technical figures drawn directly by generative AI can contain
+  invented detail. Produce figures by a process a reader can check, such as a
+  screenshot of a construction or a plot from code. The authors are responsible
+  for every figure being correct, and for any figure made or edited by AI not
+  infringing copyright or trademark.
+- **Citations.** AI tools invent references and misstate real ones. Cite only
+  work you have read, and check that each citation supports the claim it is
+  attached to.
+
+Negligent or undisclosed use of AI, intentional or not, is grounds for an
+integrity investigation under the journal's
+<a href="https://github.com/NorthAmericanGeoGebraJournal/editorial/blob/main/policies/publication-ethics.md" target="_blank" rel="noopener">publication ethics policy</a>.
+Possible outcomes are rejection, limits on future submissions to NAGJ,
+notification of the authors' institutions, and correction or retraction of a
+published article.
+
 ## Review and publication
 
 <a href="https://github.com/NorthAmericanGeoGebraJournal/editorial/blob/main/checklists/author.md" target="_blank" rel="noopener">Author checklist</a>
@@ -125,7 +174,8 @@ required.
 <a href="https://github.com/NorthAmericanGeoGebraJournal/editorial/blob/main/policies/review-process.md" target="_blank" rel="noopener">Review process</a>
 
 From 1 September 2026, submitted manuscripts are reviewed openly by members of
-the NAGJ editorial community. Accepted articles are published under
+the NAGJ editorial community. Articles published from 2027 (Volume 15) on are
+released under
 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>,
 with a permanent link back to their review record.
 
