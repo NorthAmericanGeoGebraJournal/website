@@ -57,12 +57,13 @@ which is what makes the corpus indexable by Google Scholar.
 
 ```bash
 gem install bundler jekyll
-jekyll serve            # http://localhost:4000/website/
+jekyll serve            # http://localhost:4000/
 ```
 
-Note the `/website/` path — `_config.yml` sets `baseurl: "/website"` to match
-the GitHub Pages project URL. Always link with Jekyll's `relative_url` filter so
-links survive the eventual cutover to a custom domain.
+The site is served at https://geogebrajournal.com (the `CNAME` file), so
+`_config.yml` has `url: "https://geogebrajournal.com"` and `baseurl: ""`. Keep
+linking with Jekyll's `relative_url` filter anyway, so a future move needs only
+those two lines changed.
 
 ### Validating article metadata
 
@@ -90,7 +91,8 @@ requires. It runs automatically on any pull request touching `_articles/`.
   [article-template](https://github.com/NorthAmericanGeoGebraJournal/article-template)
   and open a submission issue on
   [editorial](https://github.com/NorthAmericanGeoGebraJournal/editorial/issues/new/choose).
-  Accepted articles are added to this repo by the editors.
+  Accepted articles arrive here as pull requests opened by `@nagjbot publish`
+  (from the submission issue); an editor reviews and merges them.
 - **Found an error in a published record?** A typo, a mangled author name, a
   missing page range — open an issue or a PR against the relevant
   `_articles/<slug>.md`. Corrections are welcome; author names imported from the
