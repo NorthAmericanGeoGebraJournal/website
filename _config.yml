@@ -10,8 +10,8 @@ description: An open-access journal for GeoGebra research and teaching
 #
 # AT THE CUSTOM-DOMAIN CUTOVER, change BOTH of these in the SAME commit as the
 # CNAME file:  url -> "https://geogebrajournal.com"  and  baseurl -> ""
-url: "https://northamericangeogebrajournal.github.io"
-baseurl: "/website"
+url: "https://geogebrajournal.com"
+baseurl: ""
 
 plugins:
   - jekyll-sitemap
